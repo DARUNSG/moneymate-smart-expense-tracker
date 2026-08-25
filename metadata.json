@@ -1,0 +1,7 @@
+{
+  "name": "MoneyMate",
+  "description": "Smart Personal Money Tracking App with automatic transaction recognition and PDF reports",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
